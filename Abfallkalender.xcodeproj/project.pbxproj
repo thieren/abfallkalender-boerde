@@ -1,0 +1,853 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B100000B2F5B700000509A16 /* AbfallkalenderWidgets.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = B10000012F5B700000509A16 /* AbfallkalenderWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C200000B2F5D000000509A16 /* AbfallkalenderWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = C20000012F5D000000509A16 /* AbfallkalenderWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D300000B2F66000000509A16 /* AbfallkalenderWatchComplications.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = D30000012F66000000509A16 /* AbfallkalenderWatchComplications.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F50001002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50000002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift */; };
+		F50001012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50000012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift */; };
+		F50002002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50000002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift */; };
+		F50002012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50000012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift */; };
+		F50003002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50000002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift */; };
+		F50003012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50000012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B100000C2F5B700000509A16 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A74979652F5B591D00509A16 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B10000032F5B700000509A16;
+			remoteInfo = AbfallkalenderWidgets;
+		};
+		C200000C2F5D000000509A16 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A74979652F5B591D00509A16 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C20000032F5D000000509A16;
+			remoteInfo = AbfallkalenderWatch;
+		};
+		D300000C2F66000000509A16 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A74979652F5B591D00509A16 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D30000032F66000000509A16;
+			remoteInfo = AbfallkalenderWatchComplications;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B100000A2F5B700000509A16 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B100000B2F5B700000509A16 /* AbfallkalenderWidgets.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C200000A2F5D000000509A16 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				C200000B2F5D000000509A16 /* AbfallkalenderWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D300000A2F66000000509A16 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D300000B2F66000000509A16 /* AbfallkalenderWatchComplications.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A749796D2F5B591D00509A16 /* Abfallkalender.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Abfallkalender.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000012F5B700000509A16 /* AbfallkalenderWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AbfallkalenderWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C20000012F5D000000509A16 /* AbfallkalenderWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AbfallkalenderWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D30000012F66000000509A16 /* AbfallkalenderWatchComplications.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AbfallkalenderWatchComplications.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E40000012F70000000509A16 /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shared.xcconfig; sourceTree = "<group>"; };
+		E40000022F70000000509A16 /* Local.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.xcconfig.example; sourceTree = "<group>"; };
+		F50000002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Abfallkalender/Core/WastePickup.swift; sourceTree = SOURCE_ROOT; };
+		F50000012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Abfallkalender/Core/SharedDefaults.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A749796F2F5B591D00509A16 /* Abfallkalender */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Abfallkalender;
+			sourceTree = "<group>";
+		};
+		B10000022F5B700000509A16 /* AbfallkalenderWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AbfallkalenderWidgets;
+			sourceTree = "<group>";
+		};
+		C20000022F5D000000509A16 /* AbfallkalenderWatch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AbfallkalenderWatch;
+			sourceTree = "<group>";
+		};
+		D30000022F66000000509A16 /* AbfallkalenderWatchComplications */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AbfallkalenderWatchComplications;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A749796A2F5B591D00509A16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10000052F5B700000509A16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C20000052F5D000000509A16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D30000052F66000000509A16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A74979642F5B591D00509A16 = {
+			isa = PBXGroup;
+			children = (
+				F50000002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift */,
+				F50000012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift */,
+				A749796F2F5B591D00509A16 /* Abfallkalender */,
+				B10000022F5B700000509A16 /* AbfallkalenderWidgets */,
+				C20000022F5D000000509A16 /* AbfallkalenderWatch */,
+				D30000022F66000000509A16 /* AbfallkalenderWatchComplications */,
+				E40000032F70000000509A16 /* Config */,
+				A749796E2F5B591D00509A16 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A749796E2F5B591D00509A16 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A749796D2F5B591D00509A16 /* Abfallkalender.app */,
+				B10000012F5B700000509A16 /* AbfallkalenderWidgets.appex */,
+				C20000012F5D000000509A16 /* AbfallkalenderWatch.app */,
+				D30000012F66000000509A16 /* AbfallkalenderWatchComplications.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E40000032F70000000509A16 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				E40000012F70000000509A16 /* Shared.xcconfig */,
+				E40000022F70000000509A16 /* Local.xcconfig.example */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A749796C2F5B591D00509A16 /* Abfallkalender */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A74979782F5B591F00509A16 /* Build configuration list for PBXNativeTarget "Abfallkalender" */;
+			buildPhases = (
+				A74979692F5B591D00509A16 /* Sources */,
+				A749796A2F5B591D00509A16 /* Frameworks */,
+				A749796B2F5B591D00509A16 /* Resources */,
+				C200000A2F5D000000509A16 /* Embed Watch Content */,
+				B100000A2F5B700000509A16 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C200000D2F5D000000509A16 /* PBXTargetDependency */,
+				B100000D2F5B700000509A16 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A749796F2F5B591D00509A16 /* Abfallkalender */,
+			);
+			name = Abfallkalender;
+			packageProductDependencies = (
+			);
+			productName = Abfallkalender;
+			productReference = A749796D2F5B591D00509A16 /* Abfallkalender.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B10000032F5B700000509A16 /* AbfallkalenderWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10000072F5B700000509A16 /* Build configuration list for PBXNativeTarget "AbfallkalenderWidgets" */;
+			buildPhases = (
+				B10000042F5B700000509A16 /* Sources */,
+				B10000052F5B700000509A16 /* Frameworks */,
+				B10000062F5B700000509A16 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B10000022F5B700000509A16 /* AbfallkalenderWidgets */,
+			);
+			name = AbfallkalenderWidgets;
+			packageProductDependencies = (
+			);
+			productName = AbfallkalenderWidgets;
+			productReference = B10000012F5B700000509A16 /* AbfallkalenderWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		C20000032F5D000000509A16 /* AbfallkalenderWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C20000072F5D000000509A16 /* Build configuration list for PBXNativeTarget "AbfallkalenderWatch" */;
+			buildPhases = (
+				C20000042F5D000000509A16 /* Sources */,
+				C20000052F5D000000509A16 /* Frameworks */,
+				C20000062F5D000000509A16 /* Resources */,
+				D300000A2F66000000509A16 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D300000D2F66000000509A16 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C20000022F5D000000509A16 /* AbfallkalenderWatch */,
+			);
+			name = AbfallkalenderWatch;
+			packageProductDependencies = (
+			);
+			productName = AbfallkalenderWatch;
+			productReference = C20000012F5D000000509A16 /* AbfallkalenderWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D30000032F66000000509A16 /* AbfallkalenderWatchComplications */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D30000072F66000000509A16 /* Build configuration list for PBXNativeTarget "AbfallkalenderWatchComplications" */;
+			buildPhases = (
+				D30000042F66000000509A16 /* Sources */,
+				D30000052F66000000509A16 /* Frameworks */,
+				D30000062F66000000509A16 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D30000022F66000000509A16 /* AbfallkalenderWatchComplications */,
+			);
+			name = AbfallkalenderWatchComplications;
+			packageProductDependencies = (
+			);
+			productName = AbfallkalenderWatchComplications;
+			productReference = D30000012F66000000509A16 /* AbfallkalenderWatchComplications.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A74979652F5B591D00509A16 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					A749796C2F5B591D00509A16 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					B10000032F5B700000509A16 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					C20000032F5D000000509A16 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					D30000032F66000000509A16 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = A74979682F5B591D00509A16 /* Build configuration list for PBXProject "Abfallkalender" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A74979642F5B591D00509A16;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A749796E2F5B591D00509A16 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A749796C2F5B591D00509A16 /* Abfallkalender */,
+				B10000032F5B700000509A16 /* AbfallkalenderWidgets */,
+				C20000032F5D000000509A16 /* AbfallkalenderWatch */,
+				D30000032F66000000509A16 /* AbfallkalenderWatchComplications */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A749796B2F5B591D00509A16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10000062F5B700000509A16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C20000062F5D000000509A16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D30000062F66000000509A16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A74979692F5B591D00509A16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10000042F5B700000509A16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F50003002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift in Sources */,
+				F50003012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C20000042F5D000000509A16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F50001002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift in Sources */,
+				F50001012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D30000042F66000000509A16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F50002002F70000000509A16 /* Abfallkalender/Core/WastePickup.swift in Sources */,
+				F50002012F70000000509A16 /* Abfallkalender/Core/SharedDefaults.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B100000D2F5B700000509A16 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B10000032F5B700000509A16 /* AbfallkalenderWidgets */;
+			targetProxy = B100000C2F5B700000509A16 /* PBXContainerItemProxy */;
+		};
+		C200000D2F5D000000509A16 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C20000032F5D000000509A16 /* AbfallkalenderWatch */;
+			targetProxy = C200000C2F5D000000509A16 /* PBXContainerItemProxy */;
+		};
+		D300000D2F66000000509A16 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D30000032F66000000509A16 /* AbfallkalenderWatchComplications */;
+			targetProxy = D300000C2F66000000509A16 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A74979762F5B591F00509A16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40000012F70000000509A16 /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A74979772F5B591F00509A16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40000012F70000000509A16 /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A74979792F5B591F00509A16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40000012F70000000509A16 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Abfallkalender/Abfallkalender.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/iPhone-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A749797A2F5B591F00509A16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40000012F70000000509A16 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Abfallkalender/Abfallkalender.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/iPhone-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B10000082F5B700000509A16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40000012F70000000509A16 /* Shared.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = AbfallkalenderWidgets/AbfallkalenderWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "WidgetExtension-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WIDGET_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B10000092F5B700000509A16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40000012F70000000509A16 /* Shared.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = AbfallkalenderWidgets/AbfallkalenderWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "WidgetExtension-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WIDGET_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C20000082F5D000000509A16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40000012F70000000509A16 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AbfallkalenderWatch/AbfallkalenderWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Abfallkalender;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(APP_BUNDLE_IDENTIFIER)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WATCH_APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		C20000092F5D000000509A16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40000012F70000000509A16 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AbfallkalenderWatch/AbfallkalenderWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Abfallkalender;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(APP_BUNDLE_IDENTIFIER)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WATCH_APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		D30000082F66000000509A16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40000012F70000000509A16 /* Shared.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = AbfallkalenderWatchComplications/AbfallkalenderWatchComplications.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "WatchComplicationExtension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WATCH_COMPLICATIONS_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		D30000092F66000000509A16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40000012F70000000509A16 /* Shared.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = AbfallkalenderWatchComplications/AbfallkalenderWatchComplications.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "WatchComplicationExtension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WATCH_COMPLICATIONS_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A74979682F5B591D00509A16 /* Build configuration list for PBXProject "Abfallkalender" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A74979762F5B591F00509A16 /* Debug */,
+				A74979772F5B591F00509A16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A74979782F5B591F00509A16 /* Build configuration list for PBXNativeTarget "Abfallkalender" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A74979792F5B591F00509A16 /* Debug */,
+				A749797A2F5B591F00509A16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B10000072F5B700000509A16 /* Build configuration list for PBXNativeTarget "AbfallkalenderWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B10000082F5B700000509A16 /* Debug */,
+				B10000092F5B700000509A16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C20000072F5D000000509A16 /* Build configuration list for PBXNativeTarget "AbfallkalenderWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C20000082F5D000000509A16 /* Debug */,
+				C20000092F5D000000509A16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D30000072F66000000509A16 /* Build configuration list for PBXNativeTarget "AbfallkalenderWatchComplications" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D30000082F66000000509A16 /* Debug */,
+				D30000092F66000000509A16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A74979652F5B591D00509A16 /* Project object */;
+}

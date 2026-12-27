@@ -1,0 +1,19 @@
+Abfallkalender Börde · Ihre Daten auf einen Blick
+Sie benötigen kein Benutzerkonto. Die App speichert Ihre Adresse, Abfuhrtermine und Einstellungen auf Ihrem Gerät. Der Entwickler betreibt keinen eigenen Server für diese Daten. Die App enthält keine Werbung und zeichnet Ihr Nutzungsverhalten nicht zu Werbezwecken auf.
+
+Abfrage der Abfuhrtermine
+Bei der Adressauswahl lädt Ihr iPhone die verfügbaren Orte, Straßen und Hausnummern vom Kommunalservice Landkreis Börde AöR. Um die Termine für Ihr Grundstück abzurufen, sendet es Ort, Straße und Hausnummer an den Kommunalservice. Das geschieht auch bei automatischen Aktualisierungen im Hintergrund. Bei jeder Verbindung erhält der Kommunalservice außerdem die IP-Adresse Ihres Internetanschlusses.
+
+Standort auf Wunsch
+Sie können Ihre Adresse von Hand auswählen. Wenn Sie stattdessen Ihren Standort verwenden, übermittelt Ihr iPhone diesen an Apple, um eine passende Adresse vorzuschlagen. Die App speichert Ihre Standortkoordinaten nicht und verfolgt Ihren Standort nicht im Hintergrund. Sie können den Standortzugriff jederzeit in den Einstellungen Ihres iPhones unter „Datenschutz & Sicherheit“ → „Ortungsdienste“ ändern.
+
+Apple Watch und Datensicherung
+Wenn Sie die App auf Ihrer gekoppelten Apple Watch nutzen, überträgt Ihr iPhone Ihre Adresse und die Abfuhrtermine auch auf die Uhr. Je nach Ihren Einstellungen können die gespeicherten Daten in einer Datensicherung enthalten sein.
+
+Erinnerungen und Widgets
+Ihr iPhone plant Erinnerungen direkt auf dem Gerät. Andere Personen können möglicherweise Termine auf Ihrem Sperrbildschirm oder Zifferblatt sehen. Sie können Widgets entfernen und die Anzeige von Mitteilungen in den Geräteeinstellungen ändern.
+
+Gespeicherte Daten entfernen
+Unter „Einstellungen“ → „Adresse“ können Sie Ihre Adresse und die zugehörigen Termine löschen. Die App entfernt dann auch die geplanten Erinnerungen. Ihre Apple Watch übernimmt die Änderung beim nächsten Datenabgleich. Ihre Anzeigeoptionen und gewählten Erinnerungszeiten bleiben erhalten, bis Sie sie ändern oder die App-Daten löschen.
+
+In Entwicklungsversionen speichert die App auf dem iPhone zusätzlich Zeitpunkt, Anlass und Ergebnis der letzten zehn Aktualisierungsversuche. Diese Einträge enthalten weder Ihre Adresse noch Ihren Standort.
