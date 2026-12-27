@@ -731,7 +731,7 @@ struct AddressSettingsSheet_Previews: PreviewProvider {
 }
 
 private struct ProjectInfoView: View {
-    private let repositoryURL: URL? = nil
+    private let repositoryURL = URL(string: "https://github.com/thieren/abfallkalender-boerde")!
 
     var body: some View {
         List {
@@ -768,13 +768,8 @@ private struct ProjectInfoView: View {
                 Text("© 2026 Abfallkalender contributors. Die Lizenz für den eigenen Quellcode umfasst keine fremden Kalenderdaten, Marken oder Symbole.")
                     .font(.footnote)
                     .foregroundStyle(.secondary)
-                if let repositoryURL {
-                    Link(destination: repositoryURL) {
-                        Label("Projekt auf GitHub", systemImage: "chevron.left.forwardslash.chevron.right")
-                    }
-                } else {
-                    Label("GitHub · Noch nicht veröffentlicht", systemImage: "chevron.left.forwardslash.chevron.right")
-                        .foregroundStyle(.secondary)
+                Link(destination: repositoryURL) {
+                    Label("Projekt auf GitHub", systemImage: "chevron.left.forwardslash.chevron.right")
                 }
             }
         }

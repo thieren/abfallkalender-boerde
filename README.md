@@ -24,6 +24,11 @@ Zum Aktualisieren die Terminansicht nach unten ziehen. Mit gespeicherter Adresse
 
 Voraussetzungen: macOS, Xcode mit iOS 26.2 SDK oder neuer, für die Watch watchOS 26.2 oder neuer.
 
+```sh
+git clone https://github.com/thieren/abfallkalender-boerde.git
+cd abfallkalender-boerde
+```
+
 1. Abfallkalender.xcodeproj öffnen.
 2. Das Scheme **Abfallkalender - Debug** und einen iPhone-Simulator wählen, dann mit Cmd+R starten. Für die Watch einen gekoppelten Simulator verwenden.
 
@@ -45,13 +50,11 @@ xcodebuild -project Abfallkalender.xcodeproj -scheme Abfallkalender \
   -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
 ```
 
-Die Core-Tests verwenden simulierte Antworten und prüfen keine Live-Verfügbarkeit. GPS, Hintergrundausführung, Watch-Synchronisierung und Zustellung der Erinnerungen zusätzlich auf echten Geräten testen. Für Fehlerberichte bitte keine privaten Adressen, Gerätekennungen oder ungefilterten Logs veröffentlichen.
+Die Core-Tests verwenden simulierte Antworten und prüfen keine Live-Verfügbarkeit. GPS, Hintergrundausführung, Watch-Synchronisierung und Zustellung der Erinnerungen zusätzlich auf echten Geräten testen. Für [Fehlerberichte auf GitHub](https://github.com/thieren/abfallkalender-boerde/issues) bitte keine privaten Adressen, Gerätekennungen oder ungefilterten Logs veröffentlichen.
 
 ## Daten und Datenschutz
 
 Das iPhone ruft den Kalender direkt beim Kommunalservice ab. Der Parser liest die nach Jahren gegliederten HTML-Daten. Änderungen der Website können den Import beeinträchtigen. Widgets nutzen lokale Daten, die Watch erhält Adresse und Termine über WatchConnectivity. Für die optionale Standortsuche nutzt die App Apple Karten.
-
-
 
 ## Lizenz
 
