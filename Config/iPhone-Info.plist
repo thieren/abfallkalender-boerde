@@ -10,6 +10,8 @@
 	</array>
 	<key>CFBundleDisplayName</key>
 	<string>Abfallkalender</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Dein Standort wird auf Wunsch einmalig verwendet, um Ort, Straße und Hausnummer vorzuschlagen.</string>
 	<key>UIBackgroundModes</key>
